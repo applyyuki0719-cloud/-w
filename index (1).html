@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>日本妖怪文化 Wiki</title>
+<style>
+:root{--ink:#202b35;--paper:#f5f0e5;--cream:#fffaf0;--red:#a43b32;--blue:#315b70;--gold:#b18a4a;--muted:#716b60;--line:#d8cbb3}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif TC","PMingLiU",serif;line-height:1.7}
+body:before{content:"";position:fixed;inset:0;z-index:-1;opacity:.15;background-image:radial-gradient(#8f795b .6px,transparent .6px);background-size:7px 7px}
+.top{height:7px;background:linear-gradient(90deg,var(--red) 25%,var(--gold) 25% 50%,var(--blue) 50% 75%,var(--ink) 75%)}
+header{padding:18px 5%;background:var(--cream);border-bottom:1px solid var(--line)}.nav{max-width:1150px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:bold;letter-spacing:.08em}.brand small{display:block;font:10px Arial;letter-spacing:.2em;color:var(--muted)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:14px}
+main{max-width:1150px;margin:auto;padding:0 22px}.hero{margin:32px 0;padding:55px 6%;background:var(--blue);color:var(--cream);position:relative;overflow:hidden;box-shadow:0 12px 28px #27221b20}
+.hero:after{content:"妖";position:absolute;right:8%;top:-50px;font-size:270px;color:#ffffff12}.eyebrow{color:#e5c78c;letter-spacing:.25em;font-size:12px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.2;letter-spacing:.08em;margin:12px 0}.hero p{max-width:600px;color:#e8e1d2}
+.btn{padding:10px 17px;border:1px solid var(--gold);background:var(--gold);color:#211f1a;cursor:pointer;font:inherit;text-decoration:none;border-radius:2px}.btn.alt{background:transparent;color:var(--cream);border-color:#ffffff99}
+.head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin:40px 0 16px}.head h2{margin:0;font-size:25px}.head p{margin:2px 0;color:var(--muted);font-size:13px}.orn{color:var(--red);font-size:11px;letter-spacing:.2em}
+.tools{display:grid;grid-template-columns:1fr 220px auto;gap:10px;margin:18px 0}input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);background:var(--cream);font:inherit;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--cream);border:1px solid var(--line);padding:18px;position:relative}.card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--red)}
+.tag{font-size:11px;color:var(--blue);border:1px solid #b7c4c6;padding:2px 8px}.jp{font-size:12px;color:var(--muted)}.card h3{font-size:22px;margin:10px 0 2px}.card p{font-size:14px;color:#5e594f;min-height:48px}.foot{border-top:1px solid var(--line);padding-top:10px;font-size:12px;color:var(--muted);display:flex;justify-content:space-between;gap:8px}.linkbtn{border:0;background:none;color:var(--red);cursor:pointer;font:inherit;padding:0}
+.note{margin:20px 0;padding:12px 15px;background:#eee5d3;border-left:4px solid var(--gold);font-size:13px;color:#5e594f}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:20px 0 48px}.feature{padding:18px;background:#fffaf0b8;border-top:3px solid var(--blue)}.feature b{display:block}.feature span{font-size:13px;color:var(--muted)}
+footer{background:var(--ink);color:#e9e0d0;text-align:center;padding:25px;font-size:12px}dialog{width:min(540px,95%);border:1px solid var(--line);background:var(--cream);padding:0}dialog::backdrop{background:#14191dcc}.dh{padding:14px 20px;background:var(--blue);color:white}.db{padding:20px;display:grid;gap:10px}.db label{font-size:13px;color:var(--muted)}.da{padding:0 20px 20px;text-align:right}
+@media(max-width:760px){.grid,.features{grid-template-columns:1fr 1fr}}@media(max-width:560px){.tools,.grid,.features{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}.hero{padding:35px 22px}.hero:after{right:-30px}}
+</style></head>
+<body><div class="top"></div>
+<header><div class="nav"><div class="brand">【妖】日本妖怪文化 Wiki<small>YŌKAI CULTURE ARCHIVE</small></div><nav><a href="#home">首頁</a><a href="#database">妖怪資料庫</a><a href="#about">研究方向</a><a href="#slides">簡報規劃</a></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="eyebrow">日本民俗・傳說・視覺文化</div><h1>走入百鬼夜行<br>探索日本妖怪世界</h1><p>從古老傳說到現代創作，整理妖怪故事、日文名稱與文化線索。以資料來源為依據，逐步建立日本妖怪知識庫。</p><a class="btn" href="#database">探索妖怪資料</a></section>
+<section id="database"><div class="head"><div><div class="orn">YŌKAI CATALOGUE</div><h2>妖怪資料庫</h2><p>依照妖怪類型瀏覽，或使用關鍵字搜尋。</p></div><button class="btn" id="add">＋ 新增資料</button></div>
+<div class="tools"><input id="q" placeholder="搜尋中文、日文名稱或關鍵字…"><select id="cat"><option>全部分類</option><option>鬼類</option><option>動物妖怪</option><option>自然妖怪</option><option>幽靈與怨靈</option><option>其他妖怪</option></select><button class="btn" id="reset">清除篩選</button></div>
+<div class="grid" id="cards"></div><div class="note">注意：目前五筆為介面展示用範例卡片，並非已完成查證的 Ingest 資料。正式資料需補上故事內容、來源網址與查閱日期。</div></section>
+<section id="about"><div class="head"><div><div class="orn">ABOUT THE ARCHIVE</div><h2>研究方向</h2><p>以故事為入口，保留文化脈絡與資料出處。</p></div></div><div class="features"><div class="feature"><b>故事與傳說</b><span>整理故事摘要，留意不同地區或文獻中的版本差異。</span></div><div class="feature"><b>中日對照</b><span>記錄繁體中文名稱、日文名稱與假名讀音。</span></div><div class="feature"><b>來源可追溯</b><span>正式資料需保留文章標題、發布網站、原始網址與查閱日期。</span></div></div></section>
+<section id="slides"><div class="head"><div><div class="orn">PRESENTATION PLAN</div><h2>簡報規劃</h2><p>以日本傳統浮世繪為視覺方向，搭配精簡文字。</p></div></div><div class="features"><div class="feature"><b>01｜文化導入</b><span>介紹日本妖怪文化的基本概念與傳說背景。</span></div><div class="feature"><b>02｜代表妖怪</b><span>依分類挑選妖怪，呈現名稱、故事摘要與形象。</span></div><div class="feature"><b>03｜文化觀察</b><span>比較傳統民間傳說與現代動漫、遊戲中的再創作。</span></div></div></section>
+</main><footer>日本妖怪文化 Wiki　◆　尊重資料來源，區分傳說與史實</footer>
+<dialog id="dlg"><form id="form"><div class="dh">新增／編輯妖怪資料</div><div class="db">
+<label>中文名稱<input name="name" required></label><label>日文名稱與假名<input name="jp" placeholder="例如：河童（かっぱ）"></label>
+<label>分類<select name="category"><option>鬼類</option><option>動物妖怪</option><option>自然妖怪</option><option>幽靈與怨靈</option><option>其他妖怪</option></select></label>
+<label>故事摘要<textarea name="story" rows="3"></textarea></label><label>資料來源網址<input name="source" type="url" placeholder="https://…"></label></div><div class="da"><button type="button" class="btn" id="cancel">取消</button> <button class="btn">儲存</button></div></form></dialog>
+<script>
+const key="yokaiWikiEntries";const examples=[
+{id:"1",name:"河童",jp:"河童（かっぱ）",category:"動物妖怪",story:"展示範例：正式故事內容待蒐集與查證。",source:""},
+{id:"2",name:"天狗",jp:"天狗（てんぐ）",category:"其他妖怪",story:"展示範例：正式故事內容待蒐集與查證。",source:""},
+{id:"3",name:"雪女",jp:"雪女（ゆきおんな）",category:"自然妖怪",story:"展示範例：正式故事內容待蒐集與查證。",source:""},
+{id:"4",name:"酒吞童子",jp:"酒呑童子（しゅてんどうじ）",category:"鬼類",story:"展示範例：正式故事內容待蒐集與查證。",source:""},
+{id:"5",name:"玉藻前",jp:"玉藻前（たまものまえ）",category:"其他妖怪",story:"展示範例：正式故事內容待蒐集與查證。",source:""}];
+let data=JSON.parse(localStorage.getItem(key)||"null")||examples,editing=null;
+const $=s=>document.querySelector(s),safe=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function draw(){let q=$("#q").value.toLowerCase(),c=$("#cat").value;let list=data.filter(x=>(c==="全部分類"||x.category===c)&&[x.name,x.jp,x.story,x.category].join(" ").toLowerCase().includes(q));$("#cards").innerHTML=list.length?list.map(x=>`<article class="card"><span class="tag">${safe(x.category)}</span><span class="jp">　${safe(x.jp)}</span><h3>${safe(x.name)}</h3><p>${safe(x.story)}</p><div class="foot"><span>${x.source?`<a target="_blank" rel="noopener" href="${safe(x.source)}">資料來源 ↗</a>`:"尚未附上來源"}</span><span><button class="linkbtn" data-edit="${safe(x.id)}">編輯</button> · <button class="linkbtn" data-del="${safe(x.id)}">刪除</button></span></div></article>`).join(""):'<div>找不到符合條件的資料。</div>'}
+function persist(){localStorage.setItem(key,JSON.stringify(data));draw()}
+$("#q").oninput=draw;$("#cat").onchange=draw;$("#reset").onclick=()=>{$("#q").value="";$("#cat").selectedIndex=0;draw()};
+$("#add").onclick=()=>{editing=null;$("#form").reset();$("#dlg").showModal()};$("#cancel").onclick=()=>$("#dlg").close();
+$("#form").onsubmit=e=>{e.preventDefault();let v=Object.fromEntries(new FormData(e.target));if(editing)data=data.map(x=>x.id===editing?{...x,...v}:x);else data.push({id:String(Date.now()),...v});persist();$("#dlg").close()};
+$("#cards").onclick=e=>{let id=e.target.dataset.edit,del=e.target.dataset.del;if(id){let x=data.find(a=>a.id===id);editing=id;Object.keys(x).forEach(k=>{if($("#form").elements[k])$("#form").elements[k].value=x[k]});$("#dlg").showModal()}if(del&&confirm("確定刪除這筆資料？")){data=data.filter(x=>x.id!==del);persist()}};draw();
+</script></body></html>
